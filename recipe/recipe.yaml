@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mail-parser
-  version: "4.18.0"
+  version: "4.19.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 735e72e319541864bf4254f5a0fde8d11e426bd035aa75bd315e59f44e4e5816
+  sha256: ca8403d92086f656c6dac42d78392f9ba88264ad25d3129cd268c99c252a712e
 
 build:
   number: 0
